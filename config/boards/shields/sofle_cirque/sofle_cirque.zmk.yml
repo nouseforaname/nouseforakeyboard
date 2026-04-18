@@ -11,6 +11,7 @@ features:
   - encoder
   - underglow
   - studio
+  - pointer
 siblings:
   - sofle_cirque_left
   - sofle_cirque_right

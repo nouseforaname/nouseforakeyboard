@@ -19,9 +19,9 @@
 
         src = nixpkgs.lib.sourceFilesBySuffices self [ ".conf" ".keymap" ".dtsi" ".yml" ".shield" ".overlay" ".defconfig" ];
 
-        board = "nice_nano@2.0.0";
-        shield = "sofle_%PART%";
-        zephyrDepsHash = "sha256-weyZK5WWoqbG59n5jTVBb8u4+RUsKxf0Rnl5H3g53EQ=";
+        board = "nice_nano@2.0.0//zmk";
+        shield = "sofle_cirque_%PART%";
+        zephyrDepsHash = "sha256-13db6bDxuRDkXAGhSKx2Q/Lm9q7xfDs1kwER0PNJMVs=";
 
         meta = {
           description = "sofle58-rgb-cirque-spi";
