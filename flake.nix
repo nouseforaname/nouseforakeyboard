@@ -19,13 +19,12 @@
 
         src = nixpkgs.lib.sourceFilesBySuffices self [ ".conf" ".keymap" ".dtsi" ".yml" ".shield" ".overlay" ".defconfig" ];
 
-        board = "nice_nano_v2";
+        board = "nice_nano@2.0.0";
         shield = "sofle_%PART%";
-
-        zephyrDepsHash = "sha256-n7xX/d8RLqDyPOX4AEo5hl/3tQtY6mZ6s8emYYtOYOg=";
+        zephyrDepsHash = "sha256-weyZK5WWoqbG59n5jTVBb8u4+RUsKxf0Rnl5H3g53EQ=";
 
         meta = {
-          description = "ZMK firmware";
+          description = "sofle58-rgb-cirque-spi";
           license = nixpkgs.lib.licenses.mit;
           platforms = nixpkgs.lib.platforms.all;
         };
