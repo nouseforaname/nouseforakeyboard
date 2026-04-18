@@ -10,14 +10,15 @@
 #include <dt-bindings/zmk/rgb.h>
 #include <dt-bindings/zmk/ext_power.h>
 
+// touchpad
+#include <dt-bindings/zmk/input_transform.h>
+
 #define BASE 0
 #define LOWER 1
 #define RAISE 2
 #define ADJUST 3
 
-
 / {
-
  led_strip {
    chain-length = <36>;
  };
