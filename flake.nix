@@ -20,7 +20,7 @@
         src = nixpkgs.lib.sourceFilesBySuffices self [ ".conf" ".keymap" ".dtsi" ".yml" ".shield" ".overlay" ".defconfig" ];
 
         board = "nice_nano@2.0.0//zmk";
-        shield = "sofle_cirque_%PART%";
+        shield = "circle_%PART%";
         zephyrDepsHash = "sha256-13db6bDxuRDkXAGhSKx2Q/Lm9q7xfDs1kwER0PNJMVs=";
 
         meta = {
