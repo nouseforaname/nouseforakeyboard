@@ -22,6 +22,9 @@
         board = "nice_nano@2.0.0//zmk";
         shield = "circle_%PART%";
         zephyrDepsHash = "sha256-13db6bDxuRDkXAGhSKx2Q/Lm9q7xfDs1kwER0PNJMVs=";
+        snippets = [
+          "zmk-usb-logging"
+        ];
 
         meta = {
           description = "sofle58-rgb-cirque-spi";
