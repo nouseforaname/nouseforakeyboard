@@ -24,3 +24,6 @@
 &right_encoder {
     status = "okay";
 };
+&glidepoint_split {
+    device = <&glidepoint>;
+};

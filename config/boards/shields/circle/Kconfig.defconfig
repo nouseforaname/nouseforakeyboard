@@ -17,7 +17,10 @@ if SHIELD_CIRCLE_LEFT
 endif
 
 if SHIELD_CIRCLE_LEFT || SHIELD_CIRCLE_RIGHT
-
+  if ZMK_POINTING
+    config INPUT
+      default y
+  endif
   config ZMK_SPLIT
       default y
 

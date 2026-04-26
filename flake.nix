@@ -23,6 +23,9 @@
         shield = "circle_%PART%";
         snippets = [ "zmk-usb-logging" ];
         zephyrDepsHash = "sha256-13db6bDxuRDkXAGhSKx2Q/Lm9q7xfDs1kwER0PNJMVs=";
+        snippets = [
+          "zmk-usb-logging"
+        ];
 
         meta = {
           description = "sofle58-rgb-cirque-spi";
